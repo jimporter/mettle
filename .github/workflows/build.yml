@@ -80,7 +80,7 @@ jobs:
           # Make-backend builds
           - {os: ubuntu-24.04, compiler: gcc, version: '14', backend: 'make',
              flags: '-Wsuggest-override'}
-          - {os: ubuntu-latest, compiler: clang, version: '20', llvm-apt: true,
+          - {os: ubuntu-24.04, compiler: clang, version: '20', llvm-apt: true,
              backend: 'make'}
 
           # Boost 1.67 builds (our minimum required Boost)
